@@ -1,6 +1,14 @@
 {
   "vagas": [
     {
+      "titulo": "Tradutor Bilingue",
+      "empresa": "",
+      "local": "São Paulo - SP, 0 Km de você.",
+      "link": "https://www.infojobs.com.br/vaga-de-tradutor-bilingue-em-sao-paulo__12334081.aspx",
+      "fonte": "InfoJobs",
+      "termo_busca": "tradutor mandarim"
+    },
+    {
       "titulo": "Tradutor - Interprete",
       "empresa": "J&T Cargo do Brasil",
       "local": "Guarulhos - SP, 0 Km de você.",
@@ -61,14 +69,6 @@
       "empresa": "CRRC BRASIL EQUIPAMENTOS FERROVIARIOS LTDA.",
       "local": "2 vagas - Araraquara",
       "link": "https://www.catho.com.br/vagas/interprete-de-mandarim-araraquara-sp/39390563",
-      "fonte": "Catho",
-      "termo_busca": "intérprete mandarim"
-    },
-    {
-      "titulo": "tradutor chines",
-      "empresa": "TEAM",
-      "local": "1 vaga - Atibaia",
-      "link": "https://www.catho.com.br/vagas/tradutor-chines/38616686",
       "fonte": "Catho",
       "termo_busca": "intérprete mandarim"
     },
